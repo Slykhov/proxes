@@ -1,0 +1,3 @@
+-- Логическая схема; фактические таблицы создаются SQLAlchemy при запуске.
+-- Сущности: readers, employees, books, authors, genres, publishers,
+-- book_copies, loans, returns, book_authors.
